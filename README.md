@@ -6,11 +6,11 @@ Here's a short bio for myself since Discord's character limit in bio is shit.
 
 **Live in**: Baikonur, Russian Federation.
 
-**Age**: 19.
+**Birthday Date**: 24 of January, 2006.
 
 **Pronouns**: he\him.
 
-**Communities i actively participate in**: Furry, Command and Conquer, Battletech.
+**Communities I actively participate in**: Furry, Command and Conquer, Battletech.
 
 **Things I love and am fan of**:
 * Sci-fi (Stargate, Starcraft, Battlestar Galactica, Battletech, System Shock, Eve Online, Homeworld, Elite Dangerous, etc.);

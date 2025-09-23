@@ -2,6 +2,8 @@
  
 Here's a short bio for myself since Discord's character limit in bio is shit.
 
+https://youtu.be/vBgHKp6L7Nk?si=QQi26rxYEs5Euqfc
+
 **Irl name**: Igor.
 
 **Live in**: Baikonur, Russian Federation.

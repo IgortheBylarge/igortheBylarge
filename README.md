@@ -1,6 +1,6 @@
 ## Greetings Everyone👋
  
-Here's a short bio for myself since Discord's character limit in bio is shit.
+Here's a bio for myself since Discord's character limit in bio is shit.
 
 https://youtu.be/vBgHKp6L7Nk?si=QQi26rxYEs5Euqfc
 

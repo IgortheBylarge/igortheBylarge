@@ -18,4 +18,4 @@ https://youtu.be/vBgHKp6L7Nk?si=QQi26rxYEs5Euqfc
 
 **Things that I like:**: Fantasy, Music (Electornic, Pop, Disco, Classical), Cinematography (equally Western and Soviet ones), Canines (especially foxes), Cooking (especailly the history aspect of it)
 
-**Things that I dislike:**: Felines, political radicalism (both left and right winged), Music (Rock, Metal).
+**Things that I dislike:**: Felines, political radicalism (both left and right winged), Music (Some subgenres of Rock and Metal).
